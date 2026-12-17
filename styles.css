@@ -38,13 +38,18 @@ html {
   font-size: 16px;
   background-color: var(--bg-base);
   color: var(--text-primary);
+  overflow-x: clip;
 }
 
 body {
   font-family: var(--font-sans);
   line-height: 1.55;
   -webkit-font-smoothing: antialiased;
-  overflow-x: hidden;
+  overflow-x: clip;
+}
+
+main {
+  overflow-x: clip;
 }
 
 img {
@@ -1390,12 +1395,20 @@ button {
 }
 
 @media (max-width: 680px) {
+  .container { padding: 0 16px; }
   .section { padding: 64px 0; }
   .facts-grid, .cards-grid, .trainers-grid, .reviews-grid, .kcal-tiers {
     grid-template-columns: 1fr;
   }
+  .header__inner { gap: 10px; min-height: 64px; }
+  .logo { font-size: 1.05rem; gap: 6px; }
+  .header__actions { gap: 8px; }
+  .header__actions .btn--sm { padding: 8px 12px; font-size: 0.78rem; }
   .header__phone, .branch-select { display: none; }
-  .occupancy-bars { gap: 4px; }
+  .hero__title { font-size: clamp(1.65rem, 6.8vw, 2.2rem); }
+  .trainer-select { min-width: 0; width: 100%; }
+  .section--overlap { border-radius: 28px 28px 0 0; margin-top: -24px; padding-top: 64px; }
+  .section--overlap-bottom { margin: -20px 8px 0; border-radius: 28px; }
 }
 
 /* Energy Marquee */
