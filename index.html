@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HUMAN 24/7 — Круглосуточный фитнес-клуб в Иркутске на Байкальской, 108</title>
+  <meta name="description" content="Круглосуточный фитнес-клуб HUMAN на Байкальской, 108: 1 100 м², 125+ тренажёров Fitex Pro и UltraGym, финская сауна в карте, бесплатные мини-группы и тренер от 375 ₽." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#hero" class="logo" aria-label="HUMAN 24/7 на главную">
+        HUMAN <span class="logo__badge">24/7</span>
+      </a>
+
+      <select class="branch-select" id="branchSwitcher" aria-label="Выбор филиала сети HUMAN">
+        <option value="#hero" selected>Байкальская, 108</option>
+        <option value="https://human-irk.ru/human_lermontova">Лермонтова, 339</option>
+        <option value="https://human-irk.ru/human_2zd">2-я Железнодорожная, 25/1</option>
+      </select>
+
+      <nav class="nav" id="mainNav" aria-label="Основная навигация">
+        <a href="#gallery">Галерея</a>
+        <a href="#tour">О клубе</a>
+        <a href="#cards">Карты</a>
+        <a href="#trainers">Тренеры</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header__actions">
+        <a href="tel:+73952499555" class="header__phone">8 (3952) 49-95-55</a>
+        <a href="#trial" class="btn btn--primary btn--sm">Пробная бесплатно</a>
+        <button class="burger" id="burgerBtn" type="button" aria-label="Открыть меню" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero__bg" aria-hidden="true">
+        <img src="assets/gym/hero-neon-orange.webp" alt="" />
+      </div>
+
+      <div class="container">
+        <div class="hero__inner">
+          <div class="hero__live">
+            <span class="live-dot"></span>
+            Иркутск, Байкальская, 108 • Открыто 24/7
+          </div>
+
+          <h1 class="hero__title">
+            Твой зал <span>без пауз</span> на Байкальской
+          </h1>
+
+          <p class="hero__subtitle">
+            Мощный круглосуточный фитнес-клуб с неоновой атмосферой, панорамным светом и топовым железом. Тренируйся в своём ритме — днём или в 3 часа ночи.
+          </p>
+
+          <div class="hero__cta">
+            <a href="#trial" class="btn btn--primary">Бесплатная пробная »</a>
+            <a href="#gallery" class="btn btn--outline">▶ Галерея и стиль зала</a>
+          </div>
+
+          <div class="hero__proof">
+            <div class="avatar-stack">
+              <img src="assets/trainers/trainer-roman.jpg" alt="Тренер Роман" />
+              <img src="assets/trainers/trainer-margarita.jpg" alt="Тренер Маргарита" />
+              <img src="assets/trainers/trainer-gleb.jpg" alt="Тренер Глеб" />
+              <img src="assets/trainers/trainer-egor.jpg" alt="Тренер Егор" />
+            </div>
+            <div class="hero__proof-meta">
+              <strong>★★★★★ 5.0 Яндекс • 4.9 2ГИС</strong>
+              <span>779+ реальных оценок гостей клуба</span>
+            </div>
+          </div>
+
+          <div class="hero__tags">
+            <span class="hero-tag">1 100 м² без очередей</span>
+            <span class="hero-tag">125+ тренажёров Fitex Pro</span>
+            <span class="hero-tag">Финская сауна в карте</span>
+            <span class="hero-tag">Тренер от 375 ₽</span>
+            <span class="hero-tag">Бесплатные мини-группы</span>
+            <span class="hero-tag">24/7 без выходных</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Бегущая строка энергии -->
+    <div class="marquee-strip" aria-hidden="true">
+      <div class="marquee-track">
+        <span>24/7 БЕЗ ВЫХОДНЫХ</span><span>•</span>
+        <span>1 100 М² ПРОСТОРА</span><span>•</span>
+        <span>125+ ТРЕНАЖЁРОВ FITEX PRO &amp; ULTRAGYM</span><span>•</span>
+        <span>ФИНСКАЯ САУНА В КАРТЕ</span><span>•</span>
+        <span>ТРЕНЕР ОТ 375 ₽</span><span>•</span>
+        <span>24/7 БЕЗ ВЫХОДНЫХ</span><span>•</span>
+        <span>1 100 М² ПРОСТОРА</span><span>•</span>
+        <span>125+ ТРЕНАЖЁРОВ FITEX PRO &amp; ULTRAGYM</span><span>•</span>
+        <span>ФИНСКАЯ САУНА В КАРТЕ</span><span>•</span>
+        <span>ТРЕНЕР ОТ 375 ₽</span>
+      </div>
+    </div>
+
+    <!-- Галерея зала на всю ширину -->
+    <section class="gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Атмосфера и стиль</span>
+            <h2 class="h2">Живые фото зала: от панорамного дня до неона 24/7</h2>
+          </div>
+          <div class="gallery-filters" id="galleryFilters" role="group" aria-label="Фильтр галереи">
+            <button class="filter-btn is-active" type="button" data-gallery="all">Все фото (8)</button>
+            <button class="filter-btn" type="button" data-gallery="neon">Неон и ночь</button>
+            <button class="filter-btn" type="button" data-gallery="day">Дневной свет</button>
+            <button class="filter-btn" type="button" data-gallery="iron">Железо и кардио</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-stage" id="galleryStage">
+        <figure class="gallery-item gallery-item--wide" data-gcat="neon">
+          <img src="assets/gym/hall-neon-green.webp" alt="Неоновая подсветка зала HUMAN 24/7" loading="lazy" />
+          <figcaption class="gallery-item__cap">Фирменный неон зала ночью <span>24/7</span></figcaption>
+        </figure>
+        <figure class="gallery-item gallery-item--tall" data-gcat="neon">
+          <img src="assets/gym/cardio-night-neon.webp" alt="Ночная кардиозона с неоновым светом" loading="lazy" />
+          <figcaption class="gallery-item__cap">Кардиозона без очередей <span>Неон</span></figcaption>
+        </figure>
+        <figure class="gallery-item" data-gcat="day">
+          <img src="assets/gym/wide-overview-dexbee.webp" alt="Панорамный вид зала днём" loading="lazy" />
+          <figcaption class="gallery-item__cap">1 100 м² дневного света <span>Панорама</span></figcaption>
+        </figure>
+        <figure class="gallery-item" data-gcat="iron">
+          <img src="assets/gym/power-racks.webp" alt="Силовые рамы IronExt" loading="lazy" />
+          <figcaption class="gallery-item__cap">Силовые рамы IronExt <span>Сила</span></figcaption>
+        </figure>
+        <figure class="gallery-item" data-gcat="iron">
+          <img src="assets/gym/treadmills-curved.webp" alt="Изогнутые и беговые дорожки" loading="lazy" />
+          <figcaption class="gallery-item__cap">Дорожки и климберы <span>Кардио</span></figcaption>
+        </figure>
+        <figure class="gallery-item gallery-item--wide" data-gcat="day">
+          <img src="assets/gym/strength-panoramic.webp" alt="Зона тренажёров Fitex Pro и UltraGym" loading="lazy" />
+          <figcaption class="gallery-item__cap">Дублирование ходовых станков Fitex Pro и UltraGym <span>125+ машин</span></figcaption>
+        </figure>
+        <figure class="gallery-item" data-gcat="iron">
+          <img src="assets/gym/plate-loaded-zone.webp" alt="Нагружаемые дисками тренажёры" loading="lazy" />
+          <figcaption class="gallery-item__cap">Хаммеры и свободные веса <span>Железо</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Просмотр фото">
+      <button class="lightbox__close" id="lightboxClose" type="button" aria-label="Закрыть фото">✕</button>
+      <img id="lightboxImg" src="" alt="" />
+    </div>
+
+    <!-- Секция 2: Полоса фактов -->
+    <section class="section section--lime section--overlap" id="facts">
+      <div class="container">
+        <div class="facts-grid" style="margin-bottom: 0;">
+          <div class="fact-card">
+            <div class="fact-card__num">1 100 м²</div>
+            <div class="fact-card__label">просторного зала с панорамными окнами</div>
+          </div>
+          <div class="fact-card">
+            <div class="fact-card__num">125+</div>
+            <div class="fact-card__label">тренажёров Fitex Pro, UltraGym и IronExt</div>
+          </div>
+          <div class="fact-card">
+            <div class="fact-card__num">24/7</div>
+            <div class="fact-card__label">круглосуточный доступ без выходных</div>
+          </div>
+          <div class="fact-card">
+            <div class="fact-card__num">от 375 ₽</div>
+            <div class="fact-card__label">персональная тренировка с наставником</div>
+          </div>
+          <div class="fact-card">
+            <div class="fact-card__num">100%</div>
+            <div class="fact-card__label">чистота, оборудование и сервис по Яндексу</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Секция 3: Интерактивная экскурсия по клубу -->
+    <section class="section" id="tour">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Экскурсия по клубу</span>
+            <h2 class="h2">Всё включено в каждую клубную карту</h2>
+          </div>
+          <p class="lead">От силовых рам и кардио с панорамой на город до финских саун и ИИ-анализа состава тела.</p>
+        </div>
+
+        <div class="tour-tabs" role="tablist" aria-label="Зоны клуба HUMAN">
+          <button class="tour-tab is-active" type="button" data-tour="gym">Тренажёрный зал и кардио</button>
+          <button class="tour-tab" type="button" data-tour="groups">Бесплатные мини-группы</button>
+          <button class="tour-tab" type="button" data-tour="sauna">Финские сауны М/Ж</button>
+          <button class="tour-tab" type="button" data-tour="service">Раздевалки и «Налегке»</button>
+          <button class="tour-tab" type="button" data-tour="ai">ИИ-диагностика ACCUNIQ</button>
+        </div>
+
+        <div class="tour-panel is-active" data-tour-panel="gym">
+          <div class="tour-panel__media">
+            <img src="assets/gym/strength-panoramic.webp" alt="Тренажёрный зал Fitex Pro и UltraGym в HUMAN на Байкальской" loading="lazy" />
+          </div>
+          <div>
+            <h3 class="tour-panel__title">125+ тренажёров и панорамная кардиозона</h3>
+            <p class="lead">Обновлённый зал с дневным светом: ходовые станки продублированы, чтобы вы не ждали очередь даже вечером.</p>
+            <ul class="tour-list">
+              <li>Профессиональные линейки Fitex Pro, UltraGym и силовые рамы IronExt</li>
+              <li>Беговые и изогнутые дорожки, климберы-эскалаторы, эллипсы и гребные тренажёры</li>
+              <li>Просторный гантельный ряд и зона свободных весов</li>
+            </ul>
+            <a href="#trial" class="btn btn--primary btn--sm">Оценить зал на бесплатной тренировке</a>
+          </div>
+        </div>
+
+        <div class="tour-panel" data-tour-panel="groups">
+          <div class="tour-panel__media">
+            <img src="assets/gym/pt-squat-coaching.webp" alt="Мини-группы с тренером в HUMAN на Байкальской" loading="lazy" />
+          </div>
+          <div>
+            <h3 class="tour-panel__title">Бесплатные мини-группы до 8 человек</h3>
+            <p class="lead">Тренируйтесь с тренером в мини-группе по расписанию в приложении — это уже входит в вашу карту.</p>
+            <ul class="tour-list">
+              <li>Направления: «3D Ягодицы», «Core/Flex», «Растяжка» и «Быстрый результат»</li>
+              <li>До 8 участников — тренер успевает поправить технику каждому</li>
+              <li>Запись в один тап через приложение HUMAN 24/7</li>
+            </ul>
+            <a href="#trial" class="btn btn--primary btn--sm">Записаться на пробную</a>
+          </div>
+        </div>
+
+        <div class="tour-panel" data-tour-panel="sauna">
+          <div class="tour-panel__media">
+            <img src="assets/gym/lockers-sauna.webp" alt="Раздевалки и финская сауна в HUMAN" loading="lazy" />
+          </div>
+          <div>
+            <h3 class="tour-panel__title">Финские сауны в мужской и женской раздевалках</h3>
+            <p class="lead">Идеальное восстановление мышц и снятие стресса сразу после силовой или кардиосессии.</p>
+            <ul class="tour-list">
+              <li>Отдельные сухие финские сауны в М и Ж зонах</li>
+              <li>Просторные душевые кабины без перепадов температуры</li>
+              <li>Доступны без доплат по любому абонементу</li>
+            </ul>
+            <a href="#cards" class="btn btn--primary btn--sm">Смотреть клубные карты</a>
+          </div>
+        </div>
+
+        <div class="tour-panel" data-tour-panel="service">
+          <div class="tour-panel__media">
+            <img src="assets/gym/benches-daylight.webp" alt="Комфортный сервис и зал HUMAN" loading="lazy" />
+          </div>
+          <div>
+            <h3 class="tour-panel__title">Сервис «Налегке»: всё готово к тренировке</h3>
+            <p class="lead">Приходите в клуб после работы или утром без тяжёлых сумок — базовые вещи уже ждут вас.</p>
+            <ul class="tour-list">
+              <li>2 свежих полотенца (большое и малое) при каждом визите</li>
+              <li>Электронные замки на шкафчиках по клубному браслету/карте</li>
+              <li>Кулеры с водой, уходовая косметика и мощные фены в раздевалках</li>
+            </ul>
+            <a href="#trial" class="btn btn--primary btn--sm">Попробовать сервис бесплатно</a>
+          </div>
+        </div>
+
+        <div class="tour-panel" data-tour-panel="ai">
+          <div class="tour-panel__media">
+            <img src="assets/gym/crossover-dexbee.webp" alt="ИИ-система DexBee и диагностика ACCUNIQ" loading="lazy" />
+          </div>
+          <div>
+            <h3 class="tour-panel__title">ИИ-диагностика тела ACCUNIQ и система DexBee</h3>
+            <p class="lead">Тренируйтесь по точным данным, а не наугад: видите прогресс в цифрах с первой недели.</p>
+            <ul class="tour-list">
+              <li>Сканирование ACCUNIQ: процент жира, мышечная масса, вода и баланс тела</li>
+              <li>Нагрудные датчики пульса HUMAN с выводом зон интенсивности на экраны зала</li>
+              <li>Индивидуальные рекомендации по нагрузке прямо в смартфоне</li>
+            </ul>
+            <a href="#dexbee" class="btn btn--primary btn--sm">Подробнее про ИИ и награды ↓</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Секция 4: ИИ-тренировки DexBee и геймификация калорий -->
+    <section class="section section--lime section--overlap-bottom" id="dexbee">
+      <div class="container dexbee-grid">
+        <div class="dexbee-photo">
+          <img src="assets/gym/human-heart-sensor.webp" alt="Фирменный нагрудный датчик пульса HUMAN и система DexBee" loading="lazy" />
+        </div>
+
+        <div>
+          <span class="eyebrow">ИИ-тренировки DexBee + датчики HUMAN</span>
+          <h2 class="h2" style="margin-bottom: 14px;">Сжигайте калории — забирайте дни и абонементы в подарок</h2>
+          <p class="lead" style="margin-bottom: 24px;">
+            Надевайте нагрудный датчик HUMAN, отслеживайте пульсовые зоны на экранах зала и копите калории в приложении. Каждая тренировка приближает вас к бесплатным месяцам.
+          </p>
+
+          <div class="kcal-box">
+            <div class="kcal-box__top">
+              <span>Ваш прогресс калорий:</span>
+              <span class="kcal-value" id="kcalOutput">50 000 ккал</span>
+            </div>
+
+            <input
+              type="range"
+              class="kcal-range"
+              id="kcalSlider"
+              min="10000"
+              max="700000"
+              step="10000"
+              value="50000"
+              aria-label="Шкала накопленных калорий DexBee"
+            />
+
+            <div class="kcal-tiers">
+              <div class="kcal-tier is-unlocked" data-threshold="10000">
+                <strong>10 000 ккал</strong>
+                <span>+10 дней к карте</span>
+              </div>
+              <div class="kcal-tier is-unlocked" data-threshold="50000">
+                <strong>50 000 ккал</strong>
+                <span>+30 дней к карте</span>
+              </div>
+              <div class="kcal-tier" data-threshold="200000">
+                <strong>200 000 ккал</strong>
+                <span>+3 месяца фитнеса</span>
+              </div>
+              <div class="kcal-tier" data-threshold="700000">
+                <strong>700 000 ккал</strong>
+                <span>Пожизненная карта</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Секция 5: Клубные карты (БЕЗ ЦЕН) + Бассейн Изумруд -->
+    <section class="section" id="cards">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Клубные карты</span>
+            <h2 class="h2">Выберите формат абонемента под ваши цели</h2>
+          </div>
+          <p class="lead">Доступна беспроцентная рассрочка 0%. Точный расчёт стоимости выбранной карты отправим в Telegram или MAX за 1 минуту.</p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="plan-card">
+            <div>
+              <h3 class="plan-card__title">1 месяц</h3>
+              <p class="plan-card__sub">Идеально для уверенного старта и знакомства с клубом</p>
+              <ul class="plan-features">
+                <li>Круглосуточный доступ в клуб <strong>24/7</strong></li>
+                <li>Финская сауна М/Ж, душ и <strong>2 полотенца</strong> каждый визит</li>
+                <li>Тренировки с ИИ-системой <strong>DexBee</strong></li>
+                <li>Персональные тренировки <strong>от 375 ₽</strong></li>
+                <li><strong>5 бесплатных тренировок</strong> с тренером «Быстрый результат»*</li>
+              </ul>
+            </div>
+            <div>
+              <button class="btn btn--outline" style="width: 100%" type="button" data-card-modal="1 месяц">Узнать цену</button>
+              <p class="plan-note">* Мини-группы до 8 человек по предварительной записи в приложении.</p>
+            </div>
+          </article>
+
+          <article class="plan-card plan-card--hit">
+            <span class="plan-badge">Хит</span>
+            <div>
+              <h3 class="plan-card__title">12 месяцев</h3>
+              <p class="plan-card__sub">Максимальная выгода и привилегии для всей семьи</p>
+              <ul class="plan-features">
+                <li>Всё наполнение карты на 1 месяц (24/7, сауна, полотенца, ИИ, ПТ от 375 ₽)</li>
+                <li><strong>Семейный доступ с 10:00 до 17:00</strong>*</li>
+                <li><strong>300 бесплатных тренировок</strong> «Быстрый результат»*</li>
+                <li><strong>Заморозка 40 дней</strong> и <strong>6 гостевых визитов</strong></li>
+                <li><strong>Подарок:</strong> +30 дней к карте или карта другу на 15 дней</li>
+              </ul>
+            </div>
+            <div>
+              <button class="btn btn--primary" style="width: 100%" type="button" data-card-modal="12 месяцев">Узнать цену</button>
+              <p class="plan-note">* Условия семейного доступа и расписание мини-групп уточняйте у менеджера.</p>
+            </div>
+          </article>
+
+          <article class="plan-card">
+            <div>
+              <h3 class="plan-card__title">6 месяцев</h3>
+              <p class="plan-card__sub">Оптимальный срок для заметного результата и стабильности</p>
+              <ul class="plan-features">
+                <li>Круглосуточный доступ в клуб <strong>24/7</strong></li>
+                <li>Финская сауна М/Ж, душ и комплект полотенец</li>
+                <li>Тренировки с ИИ и персональные тренировки <strong>от 375 ₽</strong></li>
+                <li><strong>75 бесплатных тренировок</strong> «Быстрый результат»*</li>
+                <li><strong>Заморозка 30 дней</strong> и <strong>4 гостевых визита</strong></li>
+              </ul>
+            </div>
+            <div>
+              <button class="btn btn--outline" style="width: 100%" type="button" data-card-modal="6 месяцев">Узнать цену</button>
+              <p class="plan-note">* Мини-группы до 8 человек по предварительной записи в приложении.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="pool-banner">
+          <div>
+            <span class="pool-banner__tag">Новость сети с 09.03.2026</span>
+            <h3>Бассейн Дворца спорта «Изумруд» для карт на 6 и 12 месяцев</h3>
+            <p>
+              Для держателей карт на 6 и 12 месяцев филиалов сети HUMAN на <strong>2-й Железнодорожной</strong> и <strong>Лермонтова</strong> открыт доступ в бассейн ДС «Изумруд»: <strong>Пн / Ср / Пт с 20:00 до 22:00</strong>. Обязательная запись через расписание в приложении <strong>HUMAN 24/7</strong>.
+            </p>
+          </div>
+          <a href="#app" class="btn btn--outline btn--sm">Как записаться в приложении</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Секция 6: Персональные тренировки от 375 ₽ + Гарантия лучшей цены -->
+    <section class="section section--elevated" id="pt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Персональные тренировки</span>
+            <h2 class="h2">Наставник от 375 ₽ и гарантия лучшей цены</h2>
+          </div>
+          <p class="lead">«Найдёшь дешевле — тренируем бесплатно». Работайте с сертифицированным тренером по цене чашки кофе.</p>
+        </div>
+
+        <div class="pt-layout">
+          <div class="pt-guarantee">
+            <span class="pt-price-tag">от 375 ₽ за тренировку</span>
+            <h3 style="font-size: 1.25rem; margin-bottom: 10px;">Гарантия: «Найдёшь дешевле — тренируем бесплатно»</h3>
+            <p style="color: var(--text-secondary); font-size: 0.95rem;">
+              Если вы найдёте персональную тренировку такого же уровня дешевле в другом круглосуточном фитнес-клубе Иркутска — мы проведём тренировку бесплатно. Выбирайте наставника под свой бюджет и задачу.
+            </p>
+            <blockquote class="pt-quote">
+              «Просторный, чистый зал, новые тренажёры. Тренеры всегда подскажут технику и не дают слиться с цели — занимаюсь уже полгода, спина перестала болеть».
+              <cite>Отзыв гостя из 2ГИС • Рейтинг 4.9 (779 оценок)</cite>
+            </blockquote>
+          </div>
+
+          <div class="pt-tiers">
+            <div class="pt-tier-card">
+              <div>
+                <h3>Категория «Стандарт»</h3>
+                <p>Базовая постановка техники, уверенный старт для новичков, ОФП и похудение.</p>
+              </div>
+              <span class="pt-tier-badge">от 375 ₽</span>
+            </div>
+            <div class="pt-tier-card">
+              <div>
+                <h3>Категория «Элит»</h3>
+                <p>Мастера спорта, КМС и нутрициологи: рекомпозиция, сушка, личные кейсы до −30 кг.</p>
+              </div>
+              <span class="pt-tier-badge">Популярный выбор</span>
+            </div>
+            <div class="pt-tier-card">
+              <div>
+                <h3>Категория «Премиум»</h3>
+                <p>Эксперты по здоровой спине, ЛФК, послеродовому восстановлению и сложным задачам.</p>
+              </div>
+              <span class="pt-tier-badge">Топ-экспертиза</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Секция 7: Команда из 15 тренеров с фильтрацией по целям -->
+    <section class="section" id="trainers">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Команда филиала</span>
+            <h2 class="h2">15 тренеров на Байкальской, 108</h2>
+          </div>
+          <p class="lead">Выберите свою цель — покажем наставников с профильным образованием, личными кейсами и реальными отзывами.</p>
+        </div>
+
+        <div class="trainer-filters" id="trainerFilters" role="group" aria-label="Фильтр тренеров по цели">
+          <button class="filter-btn is-active" type="button" data-filter="all">Все (15)</button>
+          <button class="filter-btn" type="button" data-filter="slim">Похудение и рельеф</button>
+          <button class="filter-btn" type="button" data-filter="beginner">Новичкам</button>
+          <button class="filter-btn" type="button" data-filter="back">Здоровая спина и ЛФК</button>
+          <button class="filter-btn" type="button" data-filter="strength">Сила и масса</button>
+          <button class="filter-btn" type="button" data-filter="postpartum">После родов</button>
+        </div>
+
+        <div class="trainer-controls">
+          <label class="trainer-select-wrap">
+            <span>Выбрать тренера из списка:</span>
+            <select id="trainerSelect" class="trainer-select" aria-label="Выпадающий список тренеров"></select>
+          </label>
+          <button class="btn btn--outline btn--sm" id="toggleTrainersList" type="button" aria-expanded="false">
+            Раскрыть весь список (15) ▾
+          </button>
+        </div>
+
+        <div class="trainer-spotlight" id="trainerSpotlight"></div>
+        <div class="trainers-grid is-collapsed" id="trainersGrid"></div>
+      </div>
+    </section>
+
+    <!-- Секция 8: Светлый конверсионный блок (Островок воздуха) -->
+    <section class="section section--light" id="trial">
+      <div class="container trial-grid">
+        <div>
+          <span class="eyebrow">Бесплатный старт</span>
+          <h2 class="h2" style="margin-bottom: 14px;">Приходите на бесплатную пробную тренировку</h2>
+          <p class="lead">
+            Оцените зал 1 100 м², попробуйте тренажёры Fitex Pro, прогрейтесь в финской сауне и получите персональную рекомендацию по карте за 30 секунд.
+          </p>
+          <div class="trial-quick-bots">
+            <a href="https://t.me/HUMAN_Trener_bot" target="_blank" rel="noopener" class="btn btn--dark">Получить визит в Telegram</a>
+            <a href="https://max.ru/id380116112520_bot" target="_blank" rel="noopener" class="btn btn--primary">Записаться через MAX</a>
+          </div>
+        </div>
+
+        <form class="trial-card" id="trialForm">
+          <h3 style="font-family: var(--font-display); font-size: 1.25rem; margin-bottom: 6px;">Запись на гостевой визит</h3>
+          <p style="font-size: 0.875rem; color: var(--text-dark-muted); margin-bottom: 18px;">Выберите удобный мессенджер — сразу откроем чат с готовой заявкой.</p>
+
+          <div class="form-grid">
+            <input type="text" class="form-input" id="trialName" placeholder="Ваше имя" required />
+            <input type="tel" class="form-input" id="trialPhone" placeholder="+7 (___) ___-__-__" required />
+
+            <div class="channel-switch" role="group" aria-label="Мессенджер для связи">
+              <button type="button" class="channel-btn is-active" data-channel="telegram">Telegram</button>
+              <button type="button" class="channel-btn" data-channel="max">MAX</button>
+            </div>
+
+            <button type="submit" class="btn btn--primary" style="width: 100%">Записаться бесплатно</button>
+            <div class="form-status" id="trialStatus" role="status" aria-live="polite"></div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Секция 9: Живые отзывы из 2ГИС и Яндекс Карт -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Отзывы гостей</span>
+            <h2 class="h2">4.9 в 2ГИС и 5.0 на Яндекс Картах</h2>
+          </div>
+          <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+            <a href="https://2gis.ru/irkutsk/firm/70000001022196818" target="_blank" rel="noopener" class="btn btn--outline btn--sm">2ГИС (779 оценок)</a>
+            <a href="https://yandex.ru/maps/org/human/191422873645/" target="_blank" rel="noopener" class="btn btn--outline btn--sm">Яндекс Карты (5.0)</a>
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-card__top">
+              <span class="review-stars">★★★★★</span>
+              <span class="review-source">Яндекс Карты</span>
+            </div>
+            <p>«Занимаюсь у Натальи Пушкиной — наконец-то прошли сильные боли в спине. Сам зал после переезда светлый, чистый, в раздевалках тепло и есть сауна.»</p>
+            <span class="review-author">Ольга К. • Здоровая спина</span>
+          </article>
+
+          <article class="review-card">
+            <div class="review-card__top">
+              <span class="review-stars">★★★★★</span>
+              <span class="review-source">2ГИС</span>
+            </div>
+            <p>«Работаю по сменному графику, поэтому формат 24/7 для меня спасение. В 23:00 зал почти пустой, тренажёры Fitex Pro новые, полотенца всегда выдают на входе.»</p>
+            <span class="review-author">Дмитрий М. • Карта 12 месяцев</span>
+          </article>
+
+          <article class="review-card">
+            <div class="review-card__top">
+              <span class="review-stars">★★★★★</span>
+              <span class="review-source">Яндекс Карты</span>
+            </div>
+            <p>«Нелли — потрясающий тренер! Помогла наладить питание и уверенно чувствовать себя в зале с нуля. Бесплатные мини-группы — отличный бонус к карте.»</p>
+            <span class="review-author">Алина Р. • Новичок</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Секция 10: Приложение HUMAN 24/7 и привилегии -->
+    <section class="section section--lime section--overlap-bottom" id="app">
+      <div class="container">
+        <div class="app-box">
+          <div>
+            <span class="eyebrow">Приложение HUMAN 24/7</span>
+            <h2 class="h2" style="margin-bottom: 12px;">Весь клуб и запись на тренировки в одном приложении</h2>
+            <p class="lead">Электронный пропуск, онлайн-запись на мини-группы «Быстрый результат» и к тренеру без звонков, учёт сожжённых калорий DexBee и заморозка карты в 2 клика.</p>
+            <div class="app-stores">
+              <a href="https://apps.apple.com/ru/app/human-24-7/id6465135041" target="_blank" rel="noopener" class="btn btn--dark btn--sm">App Store (iOS)</a>
+              <a href="https://play.google.com/store/apps/details?id=com.impulsecrm.humanirkutsk" target="_blank" rel="noopener" class="btn btn--dark btn--sm">Google Play (Android)</a>
+            </div>
+          </div>
+
+          <div class="perks-list">
+            <div class="perk-item">
+              <strong>Скидки до 30% у партнёров</strong>
+              <span>Бонусная программа для всех держателей активных клубных карт HUMAN в Иркутске.</span>
+            </div>
+            <div class="perk-item">
+              <strong>Еженедельные розыгрыши карт</strong>
+              <span>Участвуйте в активностях нашего Telegram-канала и выигрывайте продление абонемента.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Секция 11: Честный FAQ + Контакты и маршрут -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Частые вопросы</span>
+            <h2 class="h2">Честно отвечаем до визита в клуб</h2>
+          </div>
+        </div>
+
+        <div class="faq-list" id="faqList">
+          <div class="faq-item is-open">
+            <button class="faq-q" type="button">Как найти вход и где припарковаться? <span>−</span></button>
+            <div class="faq-a">Адрес: ул. Байкальская, 108 (рядом ост. «Диагностический центр» и к-р «Баргузин»). Подъём на 2 этаж по зелёной лестнице. Возле здания есть большая бесплатная парковка.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button">Есть ли в здании лифт или пандус для колясок? <span>+</span></button>
+            <div class="faq-a">Пишем честно: вход в филиал на Байкальской расположен на 2 этаже, подъём осуществляется по лестнице без лифта.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button">Что нужно брать с собой на первую тренировку? <span>+</span></button>
+            <div class="faq-a">Только спортивную форму и чистые кроссовки. Два свежих полотенца (большое и малое), воду в кулерах, фен и уходовую косметику предоставляем бесплатно.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button">Когда лучше приходить, чтобы не было очереди к тренажёрам? <span>+</span></button>
+            <div class="faq-a">Пик посещаемости — в будни с 17:00 до 20:00, но даже тогда ходовые тренажёры продублированы. С 22:00 до 17:00 в зале максимально свободно.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button">Как узнать точную цену карты и оформить рассрочку 0%? <span>+</span></button>
+            <div class="faq-a">Нажмите «Узнать цену» на любой карточке тарифа выше — менеджер сразу рассчитает стоимость на выбранный срок в Telegram или MAX и подскажет условия беспроцентной рассрочки.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--elevated" id="contacts">
+      <div class="container contacts-grid">
+        <div class="contact-card">
+          <h3>HUMAN на Байкальской, 108</h3>
+          <div class="contact-lines">
+            <div><strong>Адрес:</strong> г. Иркутск, ул. Байкальская, 108, 2 этаж (зелёная лестница)</div>
+            <div><strong>Ориентир:</strong> ост. «Диагностический центр» (1 мин) и к-р «Баргузин»</div>
+            <div><strong>Режим работы:</strong> 24/7, круглосуточно без выходных (пробные: пн–сб 15:00–21:00)</div>
+            <div><strong>Телефон:</strong> <a href="tel:+73952499555">8 (3952) 49-95-55 (доб. 4)</a> • <a href="tel:+79021777506">+7 (902) 177-75-06</a></div>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+            <a href="https://2gis.ru/irkutsk/firm/70000001022196818" target="_blank" rel="noopener" class="btn btn--primary btn--sm">Маршрут в 2ГИС</a>
+            <a href="https://yandex.ru/maps/org/human/191422873645/" target="_blank" rel="noopener" class="btn btn--outline btn--sm">Яндекс Карты</a>
+            <a href="https://vk.ru/human__irk" target="_blank" rel="noopener" class="btn btn--outline btn--sm">ВКонтакте</a>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <h3>Другие филиалы сети HUMAN в Иркутске</h3>
+          <div class="branches-mini">
+            <a href="https://human-irk.ru/human_2zd" target="_blank" rel="noopener" class="branch-link">
+              <div><strong>2-я Железнодорожная, 25/1</strong><div style="color: var(--text-muted); font-size: 0.8rem;">2 200 м² • 2 зала групповых • Бассейн «Изумруд»</div></div>
+              <span>→</span>
+            </a>
+            <a href="https://human-irk.ru/human_lermontova" target="_blank" rel="noopener" class="branch-link">
+              <div><strong>Лермонтова, 339</strong><div style="color: var(--text-muted); font-size: 0.8rem;">700 м² • Ост. «Микрохирургия глаза» • Бассейн «Изумруд»</div></div>
+              <span>→</span>
+            </a>
+            <a href="https://human-girl.ru/" target="_blank" rel="noopener" class="branch-link">
+              <div><strong>HUMAN Girl</strong><div style="color: var(--text-muted); font-size: 0.8rem;">Женский фитнес-проект сети в Иркутске</div></div>
+              <span>→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <strong style="color: var(--text-primary);">ИП Белобородова Анна Степановна</strong><br />
+        ИНН 380116112520 • ОГРНИП 322385000066264 • г. Иркутск, ул. Байкальская, 108
+      </div>
+      <div class="footer__links">
+        <a href="https://disk.yandex.ru/i/xuLdbhBNsCn8Hw" target="_blank" rel="noopener">Публичная оферта</a>
+        <a href="https://disk.yandex.ru/d/f4UrvfvWziBldQ" target="_blank" rel="noopener">Оферта на подписку</a>
+        <a href="https://disk.yandex.ru/i/1IaLVp0kZ2bnCA" target="_blank" rel="noopener">Политика ПДн</a>
+        <a href="https://disk.yandex.ru/i/ZmvS2RRdcw6tOw" target="_blank" rel="noopener">Согласие на обработку ПДн</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Модалка расчёта стоимости карты -->
+  <div class="modal" id="cardModal" aria-hidden="true" role="dialog" aria-labelledby="modalTitle">
+    <div class="modal__dialog">
+      <button class="modal__close" id="modalClose" type="button" aria-label="Закрыть окно">✕</button>
+      <span class="eyebrow">Расчёт стоимости карты</span>
+      <h3 id="modalTitle" style="font-family: var(--font-display); font-size: 1.35rem; margin-bottom: 10px;">Карта: 12 месяцев</h3>
+      <p style="color: var(--text-secondary); font-size: 0.92rem; margin-bottom: 18px;">
+        Отправим актуальную цену выбранного абонемента и расскажем про беспроцентную рассрочку 0% в удобном мессенджере.
+      </p>
+      <div style="display: grid; gap: 10px;">
+        <a id="modalTgLink" href="https://t.me/HUMAN_Trener_bot" target="_blank" rel="noopener" class="btn btn--primary" style="width: 100%">Узнать цену в Telegram</a>
+        <a id="modalMaxLink" href="https://max.ru/id380116112520_bot" target="_blank" rel="noopener" class="btn btn--outline" style="width: 100%">Узнать цену в MAX</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
