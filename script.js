@@ -225,3 +225,11 @@ if ('IntersectionObserver' in window) {
     io.observe(el);
   });
 }
+
+// Короткий прелоадер страницы
+const preloader = document.getElementById('preloader');
+if (preloader) {
+  const hidePreloader = () => preloader.classList.add('is-done');
+  setTimeout(hidePreloader, 520);
+  window.addEventListener('load', () => setTimeout(hidePreloader, 250));
+}
